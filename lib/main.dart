@@ -3,14 +3,13 @@ import 'package:flutter/material.dart';
 import 'services/notification_service.dart';
 import 'package:permission_handler/permission_handler.dart';
 
-
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
   await NotificationService.init();
   await Permission.notification.request();
   runApp(const MyApp());
-}git --version
+}
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});

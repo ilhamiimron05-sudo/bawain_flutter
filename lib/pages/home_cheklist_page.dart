@@ -46,7 +46,7 @@ class _HomeCheklistPageState extends State<HomeCheklistPage> {
     );
 
     if (result is NoteModel) {
-      final id = DateTime.now().millisecondsSinceEpoch;
+      final id = DateTime.now().millisecondsSinceEpoch ~/ 1000;
 
       repo.add(result);
 
@@ -70,7 +70,7 @@ class _HomeCheklistPageState extends State<HomeCheklistPage> {
     );
 
     if (result is NoteModel) {
-      final id = DateTime.now().millisecondsSinceEpoch;
+      final id = DateTime.now().millisecondsSinceEpoch ~/ 1000;
 
       await NotificationService.cancel(id);
 
